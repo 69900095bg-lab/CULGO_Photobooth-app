@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photobooth App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glass-container">
+        <h1>📸 Photobooth</h1>
+        
+        <div class="camera-section">
+            <video id="video-feed" autoplay playsinline></video>
+        </div>
+
+        <div class="controls-section">
+            <select id="filter-select" class="glass-input">
+                <option value="none">Normal</option>
+                <option value="grayscale(100%)">Grayscale</option>
+                <option value="sepia(100%)">Sepia</option>
+                <option value="invert(100%)">Invert</option>
+                <option value="hue-rotate(90deg)">Cold</option>
+                <option value="contrast(150%)">High Contrast</option>
+            </select>
+
+            <button id="capture-btn" class="glass-button">Take Snapshot</button>
+        </div>
+
+        <div class="snapshot-section" id="snapshot-section" style="display: none;">
+            <h3>Your Snapshot</h3>
+            <canvas id="photo-canvas"></canvas>
+            <button id="download-btn" class="glass-button primary">Download Photo</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
